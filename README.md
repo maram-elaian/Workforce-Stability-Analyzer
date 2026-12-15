@@ -1,4 +1,4 @@
-#  Workforce Stability Analyzer
+# 💲 Workforce Stability Analyzer
 
 An end-to-end **HR Analytics & Machine Learning** project that explores why employees leave, and predicts which employees are at risk of attrition — combining exploratory analysis, a Random Forest classifier, explainable AI (SHAP), and an interactive Streamlit dashboard.
 
